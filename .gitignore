@@ -1,0 +1,15 @@
+
+# .NET
+bin/
+obj/
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# User-specific files
+*.user
+*.suo
